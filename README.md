@@ -1,6 +1,7 @@
 # Pi Agent startup message
 
-This Linux-only project adds the message `Loading Pi Agent...` immediately before the Pi command starts. It supports Bash and Fish: Bash is required, while Fish is optional and is configured automatically when installed.
+In some cases, if you add many extensios or MCP servers to Pi Agent, you need to wait for a few seconds to load.
+This Linux-only project adds the message `Loading Pi Agent...` immediately before the `pi` command starts. It supports Bash and Fish: Bash is required, while Fish is optional and is configured automatically when installed.
 
 ## Quick start
 
